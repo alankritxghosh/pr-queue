@@ -1,0 +1,55 @@
+:root {
+  --bg: #0e0e0c;
+  --surface: #161614;
+  --surface-hi: #1e1e1b;
+  --ink: #f4f1ea;
+  --ink-soft: #a8a49a;
+  --ink-muted: #6e6a60;
+  --border: #26241f;
+  --border-strong: #36332d;
+
+  --state-open: #7bd66b;
+  --state-draft: #a8a49a;
+  --state-merged: #c49aff;
+  --state-closed: #ff8a6b;
+
+  --check-pass: #7bd66b;
+  --check-fail: #ff8a6b;
+  --check-pending: #e5c46b;
+
+  --accent: #212121;
+  --accent-ink: #fbfaf6;
+
+  --shadow-popup: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 8px 32px rgba(0, 0, 0, 0.45), 0 0 0 1px
+    rgba(255, 255, 255, 0.04);
+
+  --font-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui,
+    sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #fbfaf6;
+    --surface: #ffffff;
+    --surface-hi: #f4f2ec;
+    --ink: #161614;
+    --ink-soft: #5a564e;
+    --ink-muted: #9a958a;
+    --border: #e8e4da;
+    --border-strong: #d4d0c5;
+
+    --state-open: #2f7a4a;
+    --state-draft: #8e8a82;
+    --state-merged: #7144b0;
+    --state-closed: #b83a3a;
+
+    --check-pass: #2f7a4a;
+    --check-fail: #b83a3a;
+    --check-pending: #a07b1f;
+
+    --shadow-popup: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 32px rgba(20, 18, 14, 0.08), 0 0 0 1px
+      rgba(0, 0, 0, 0.04);
+  }
+}
